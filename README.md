@@ -3,7 +3,7 @@ Hi, I'm Anietie Asuquo, an AI researcher and engineer in London, and the founder
 ## About Me
 
 - 💻 Engineering: Python, Rust, Java, Kotlin, TypeScript, NodeJS, AWS, GCP, Docker, Kubernetes, Terraform, etc.
-- 🚀 Entrepreneur: [Colyon](https://www.colyon.ai/).
+- 🚀 Entrepreneur: [Colyon](https://www.colyon.com/).
 - 🎨 Open Source Contributor: [testcontainers](https://www.npmjs.com/package/testcontainers/), [GCloud](https://node.testcontainers.org/modules/gcloud/), [NodeJS ecosystem](https://node.testcontainers.org/).
 - 🌟 Creator: [TSPA](https://www.npmjs.com/package/tspa) NPM library.
 - 💼 Interests: AI, Reinforcement Learning, Machine Learning, Robotics
