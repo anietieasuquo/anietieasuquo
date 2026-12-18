@@ -11,5 +11,4 @@ Hi, I'm Anietie Asuquo, an AI researcher and engineer in London, and the founder
 
 ## Connect with Me
 
-- Connect with me on [LinkedIn](https://www.linkedin.com/in/anietieasuquo/)
-- Email: [hello@anietieasuquo.com](mailto:hello@anietieasuquo.com)
+- Web page [Personal page](https://www.anietieasuquo.com/)
